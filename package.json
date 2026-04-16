@@ -1,0 +1,14 @@
+{
+  "name": "apk-download",
+  "version": "1.0.0",
+  "description": "Secure APK direct download server",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
